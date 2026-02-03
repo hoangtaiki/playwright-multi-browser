@@ -1,0 +1,39 @@
+{
+  "name": "playwright-multi-browser",
+  "version": "1.0.0",
+  "description": "TypeScript Playwright demo showcasing multiple browsers and pages",
+  "main": "index.js",
+  "scripts": {
+    "start:single": "tsx src/single-browser.ts",
+    "start:chrome-safari": "tsx src/chrome-safari.ts",
+    "start:triple": "tsx src/triple-browser.ts",
+    "start:multi-page": "tsx src/multi-page.ts",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts --fix",
+    "format": "prettier --write .",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "browser-automation",
+    "e2e-testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.54.0",
+    "@typescript-eslint/parser": "^8.54.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "prettier": "^3.8.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.0.0"
+  }
+}

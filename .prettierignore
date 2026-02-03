@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+*.png
+*.jpg
+*.jpeg
+.vscode/
+.idea/
+*.swp
+*.swo
+playwright-report/
+playwright/.cache/
